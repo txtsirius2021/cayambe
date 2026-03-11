@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Cayambe Express</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        :root {
+            --neon-color: #00f2ff; 
+        }
+
+        body { 
+            overflow-x: hidden; 
+            background-color: #0a0a0a;
+        }
+
+        /* --- ESCENA DEL TREN --- */
+        .estacion {
+            position: relative;
+            width: 100%;
+            height: 200px;
+            margin-top: 50px;
+            display: flex;
+            align-items: flex-end;
+        }
+
+        /* La persona: ahora está un poco más arriba para que el tren pase POR DELANTE */
+        .personita {
+            position: absolute;
+            bottom: 55px; /* Más arriba de la vía */
+            left: 25%;
+            font-size: 2.8rem;
+            z-index: 1; /* Detrás del tren */
+            transform: scaleX(-1); /* Mirando hacia el tren */
+        }
+
+        .via {
+            position: absolute;
+            bottom: 30px;
+            width: 100%;
+            height: 8px;
+            background: linear-gradient(90deg, #333 50%, #444 50%);
+            background-size: 40px 100%;
+            z-index: 2;
+        }
+
+        /* --- ANIMACIÓN DEL TREN (SOLO HACIA ADELANTE) --- */
+        .tren-movil {
+            position: absolute;
+            bottom: 35px;
+            left: -800px; /* Inicia muy atrás */
+            display: flex;
+            align-items: flex-end;
+            z-index: 10; /* Por delante de la persona */
+            animation: viaje-derecha 12s linear infinite;
+        }
+
+        .locomotora {
+            font-size: 4.5rem;
+            filter: drop-shadow(0 0 15px var(--neon-color));
+            white-space: nowrap;
+        }
+
+        .humo {
+            position: absolute;
+            top: -25px;
+            left: 50px;
+            font-size: 1.8rem;
+            animation: vapor 1.2s infinite;
+            opacity: 0;
+        }
+
+        /* Movimiento forzado a la derecha */
+        @keyframes viaje-derecha {
+            0% {
+                left: -800px;
+            }
+            100% {
+                left: 100vw;
+            }
+        }
+
+        @keyframes vapor {
+            0% { transform: translateY(0) scale(1); opacity: 0; }
+            40% { opacity: 0.8; }
+            100% { transform: translateY(-50px) scale(2); opacity: 0; }
+        }
+
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            border: 1px solid var(--neon-color);
+            padding: 40px;
+            border-radius: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo"><i class="fas fa-train"></i> Cayambe<span>Turístico</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="sitios.html">Sitios Turísticos</a></li>
+            <li><a href="huayco.html">Huayco Machay</a></li>
+            <li><a href="contactos.html" class="active">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <div class="glass-panel" style="max-width: 850px; margin: 0 auto;">
+            <h2 style="color: var(--neon-color); text-align: center; margin-bottom: 25px;">Buzón de Sugerencias</h2>
+            <form style="display: grid; gap: 15px;">
+                <input type="text" placeholder="Nombre" style="padding: 12px; background: #000; border: 1px solid var(--neon-color); color: white; border-radius: 8px;">
+                <textarea placeholder="¿Alguna duda sobre el viaje?" rows="3" style="padding: 12px; background: #000; border: 1px solid var(--neon-color); color: white; border-radius: 8px;"></textarea>
+                <button type="submit" style="background: var(--neon-color); color: #000; padding: 12px; border: none; border-radius: 8px; font-weight: bold; cursor: pointer;">ENVIAR CORREO</button>
+            </form>
+        </div>
+    </main>
+
+    <div class="estacion">
+        <div class="personita">🙋‍♂️</div> <div class="via"></div>
+        <div class="tren-movil">
+            <span class="humo">💨</span>
+            <span class="locomotora">🚂  🚃  🚃  🚃 🚃 🚃 🚃 </span>
+        </div>
+    </div>
+
+    <footer style="text-align: center; padding: 20px; background: #000; border-top: 1px solid #111;">
+        <p style="opacity: 0.4; font-size: 0.7rem;">&copy; 2026 - No se cruce por la vía del tren.</p>
+    </footer>
+
+</body>
+</html>

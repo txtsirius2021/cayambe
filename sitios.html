@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sitios Turísticos | Cayambe & Towelie GIF</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Paleta de colores Neón actualizada */
+        :root {
+            --neon-color: #00f2ff; 
+            --towelie-purple: #a29bfe;
+        }
+        
+        body {
+            background: radial-gradient(circle at center, #1a1a1a 0%, #000 100%);
+        }
+
+        .navbar { border-bottom: 2px solid var(--towelie-purple); }
+        .nav-links a:hover, .nav-links a.active { color: var(--towelie-purple); text-shadow: 0 0 15px var(--towelie-purple); }
+        .info h3 { color: var(--neon-color) !important; text-transform: uppercase; }
+        
+        /* El Toallín GIF Flotante */
+        .towelie-container {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 9999;
+            width: 150px; /* Un poco más grande para que se note el GIF */
+            cursor: pointer;
+            filter: drop-shadow(0 0 8px var(--towelie-purple));
+            transition: transform 0.3s ease;
+        }
+
+        .towelie-container:hover {
+            transform: translateY(-20px) scale(1.1);
+        }
+
+        .towelie-speech {
+            position: absolute;
+            top: -60px;
+            right: 20px;
+            background: #fff;
+            color: #000;
+            padding: 8px 15px;
+            border-radius: 15px;
+            font-size: 0.9rem;
+            font-weight: bold;
+            white-space: nowrap;
+            display: none;
+            box-shadow: 0 0 15px var(--neon-color);
+        }
+
+        .towelie-speech::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            right: 20px;
+            border-left: 10px solid transparent;
+            border-right: 10px solid transparent;
+            border-top: 10px solid #fff;
+        }
+
+        .towelie-container:hover .towelie-speech {
+            display: block;
+            animation: bounce 0.5s infinite alternate;
+        }
+
+        @keyframes bounce {
+            from { transform: translateY(0); }
+            to { transform: translateY(-5px); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="towelie-container">
+        <div class="towelie-speech">"¿Visitaras Cayambe :0?" 🌿</div>
+        <img src="video 4k/xd.gif" alt="Toallín Animado" style="width: 100%; border-radius: 10px;">
+    </div>
+
+    <nav class="navbar">
+        <div class="logo"><i class="fas fa-mountain"></i> Cayambe<span>Sitios</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="sitios.html" class="active">Sitios Turísticos</a></li>
+            <li><a href="huayco.html">Huayco Machay</a></li>
+            <li><a href="contactos.html">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <header style="text-align: center; margin-bottom: 60px;">
+            <h1 style="font-size: 3.5rem; color: var(--neon-color); text-shadow: 0 0 20px rgba(0, 242, 255, 0.6);">
+                EXPLORA CAYAMBE
+            </h1>
+            <p style="color: var(--towelie-purple); font-weight: bold; letter-spacing: 2px;">LUGARES QUE TE DEJARÁN ELEVADO</p>
+        </header>
+
+        <div class="sites-grid">
+            <article class="site-card">
+                <img src="img/volcan cayambe.jpg" alt="Volcán">
+                <div class="site-overlay">
+                    <div class="info"><h3>Volcán Cayambe</h3><p>La cima más alta de la línea ecuatorial.</p></div>
+                </div>
+            </article>
+
+            <article class="site-card">
+                <img src="img/Reloj Solar Quitsato Cayambe.JPG" alt="Quitsato">
+                <div class="site-overlay">
+                    <div class="info"><h3>Reloj Solar Quitsato</h3><p>Donde el tiempo se mide con el sol.</p></div>
+                </div>
+            </article>
+
+            <article class="site-card">
+                <img src="img/Hacienda Guachalá Cayambe.jpg" alt="Guachalá">
+                <div class="site-overlay">
+                    <div class="info"><h3>Hacienda Guachalá</h3><p>Historia en cada rincón.</p></div>
+                </div>
+            </article>
+
+            <article class="site-card">
+                <img src="img/Pucará de Quitoloma Cayambe.jpeg" alt="Quitoloma">
+                <div class="site-overlay">
+                    <div class="info"><h3>Pucará de Quitoloma</h3><p>Fortaleza de los guerreros del sol.</p></div>
+                </div>
+            </article>
+
+            <article class="site-card">
+                <img src="img/Cascada de Cariacu Ayora.jpg" alt="Cariacu">
+                <div class="site-overlay">
+                    <div class="info"><h3>Cascada de Cariacu</h3><p>Pureza en estado líquido.</p></div>
+                </div>
+            </article>
+
+            <article class="site-card">
+                <img src="img/Laguna de San Marcos Cayambe.jpg" alt="San Marcos">
+                <div class="site-overlay">
+                    <div class="info"><h3>Laguna de San Marcos</h3><p>Paz absoluta en el páramo.</p></div>
+                </div>
+            </article>
+
+            <article class="site-card">
+                <img src="img/Humedales de Paquiestancia Cayambe.jpeg" alt="Paquiestancia">
+                <div class="site-overlay">
+                    <div class="info"><h3>Paquiestancia</h3><p>Agua que da vida.</p></div>
+                </div>
+            </article>
+
+            <article class="site-card">
+                <img src="img/Bosque de Polylepis Cayambe.png" alt="Polylepis">
+                <div class="site-overlay">
+                    <div class="info"><h3>Bosque de Polylepis</h3><p>El bosque de papel.</p></div>
+                </div>
+            </article>
+
+            <article class="site-card">
+                <img src="img/Iglesia Matriz de Cayambe.jpg" alt="Iglesia">
+                <div class="site-overlay">
+                    <div class="info"><h3>Iglesia Matriz</h3><p>Fe y arquitectura.</p></div>
+                </div>
+            </article>
+
+            <article class="site-card">
+                <img src="img/Parque Central de Cayambe 23 de Julio.jpeg" alt="Parque">
+                <div class="site-overlay">
+                    <div class="info"><h3>Parque 23 de Julio</h3><p>Donde todo comienza.</p></div>
+                </div>
+            </article>
+
+            <article class="site-card">
+                <img src="img/Museo de la Ciudad Cayambe.jpeg" alt="Museo">
+                <div class="site-overlay">
+                    <div class="info"><h3>Museo de la Ciudad</h3><p>Nuestra herencia.</p></div>
+                </div>
+            </article>
+
+            <article class="site-card">
+                <img src="img/Pucará de Quitoloma Cayambe.jpg" alt="Moras Pungo">
+                <div class="site-overlay">
+                    <div class="info"><h3>Pucará de Moras Pungo</h3><p>Estrategia ancestral.</p></div>
+                </div>
+            </article>
+
+            <article class="site-card">
+                <img src="img/cementerio indigena .JPG" alt="Cementerio">
+                <div class="site-overlay">
+                    <div class="info"><h3>Cementerio Indígena</h3><p>Tierra sagrada.</p></div>
+                </div>
+            </article>
+
+            <article class="site-card">
+                <img src="img/Pucará de Achupallas Cayambe.jpeg" alt="Achupallas">
+                <div class="site-overlay">
+                    <div class="info"><h3>Pucará de Achupallas</h3><p>Historia Kayambi.</p></div>
+                </div>
+            </article>
+
+            <article class="site-card">
+                <img src="img/Bizcochos de Cayambe horno de leña.jpg" alt="Bizcochos">
+                <div class="site-overlay">
+                    <div class="info"><h3>Fábricas de Bizcochos</h3><p>Imposible comer solo uno.</p></div>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Turismo Cayambe | ¡No olvides tu toalla! 🦇</p>
+    </footer>
+</body>
+</html>
